@@ -13,6 +13,9 @@ details about successful S3 API requests.
 - AWS credentials and the app's login values, provided through environment
   variables
 
+The root `requirements.txt` lists the Python packages used by the app and is
+read automatically by Streamlit Community Cloud during deployment.
+
 ## Configure
 
 Set the following environment variables before starting the app:
