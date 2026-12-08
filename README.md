@@ -13,8 +13,8 @@ details about successful S3 API requests.
 - AWS credentials and the app's login values, provided through environment
   variables
 
-The root `requirements.txt` lists the Python packages used by the app and is
-read automatically by Streamlit Community Cloud during deployment.
+The project dependencies are declared in `pyproject.toml` and pinned in
+`uv.lock`. Streamlit Community Cloud uses the lockfile to install them.
 
 ## Configure
 
